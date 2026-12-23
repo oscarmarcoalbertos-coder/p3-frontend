@@ -1,0 +1,4 @@
+.env
+acquisition-service/
+prediction-service/
+orchestrator-service/
